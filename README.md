@@ -8,7 +8,7 @@ The Trailmur app's code is private. Its map data is not: the Region file that sh
 
 - **Region data releases.** Each app release that changes the Region file attaches that file to a release of this repository, under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - **The Region build script**, which turns a Geofabrik extract into the Region file. It moves here from the app repository as a separate step.
-- **The privacy policy** in Ukrainian and English, [`privacy/index.html`](privacy/index.html), served by GitHub Pages at https://morozander.github.io/trailmur-data/privacy/.
+- **The privacy policy** in Ukrainian and English, [`privacy/index.html`](privacy/index.html), served by GitHub Pages at https://trailmur.app/privacy/ (the `CNAME` file sets the custom domain).
 
 ## Why
 
